@@ -1,2 +1,1 @@
-# demo_lucky
-Página demo para emprendimiento
+﻿# demo_lucky
