@@ -1,0 +1,281 @@
+<!DOCTYPE html>
+<html lang="es-PE">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="robots" content="noindex, nofollow" />
+  <title>Plataformas de Conversión | Demo Comercial</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Instrument+Sans:wght@400;500;600;700&family=Space+Grotesk:wght@500;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <div class="demo-banner" role="status">
+    ENTORNO DEMO — Simulación interactiva de embudo y métricas ilustrativas (no representa clientes reales).
+  </div>
+
+  <header class="topbar">
+    <div class="container topbar__inner">
+      <a class="brand" href="#top" data-track="brand_click">
+        <span class="brand__mark"></span>
+        <span>ConvertLab <strong>PE</strong></span>
+      </a>
+      <nav class="nav">
+        <a href="#quiebre">Diferencia</a>
+        <a href="#simulador">Simulador</a>
+        <a href="#planes">Planes</a>
+        <a class="btn btn--sm btn--primary" href="#diagnostico" data-track="nav_cta">Pedir diagnóstico</a>
+      </nav>
+    </div>
+  </header>
+
+  <main id="top">
+    <!-- 1. HERO -->
+    <section class="hero">
+      <div class="container hero__grid">
+        <div>
+          <p class="eyebrow">Infraestructura + UX + Medición en Perú</p>
+          <h1>No hacemos páginas web. Construimos plataformas que convierten clics en pedidos.</h1>
+          <p class="lead">
+            Unimos captura directa por WhatsApp o agenda, pagos locales (Yape/Plin y tarjeta),
+            Libro de Reclamaciones (Ley 32495) y continuidad administrada con dominio a tu nombre.
+          </p>
+          <div class="actions">
+            <a class="btn btn--primary" href="#simulador" data-track="hero_sim_cta">Ver cómo convierte</a>
+            <a class="btn btn--ghost" href="#diagnostico" data-track="hero_wa_cta">Armar diagnóstico</a>
+          </div>
+          <ul class="hero__checks">
+            <li>Dominio titularidad cliente</li>
+            <li>Edge / SSL / Backups externos</li>
+            <li>Eventos listos para GA4 y Meta</li>
+          </ul>
+        </div>
+        <aside class="hero-card">
+          <div class="hero-card__top">
+            <span class="dot"></span>
+            <span>Telemetría de embudo (simulada)</span>
+          </div>
+          <div class="kpi-row">
+            <div>
+              <strong id="heroConv">4.8%</strong>
+              <span>Conversión estimada</span>
+            </div>
+            <div>
+              <strong id="heroTime">&lt; 1.4s</strong>
+              <span>Carga móvil</span>
+            </div>
+          </div>
+          <p class="hero-card__note">
+            Menos pasos entre el anuncio o historia y el cierre real en caja o WhatsApp.
+          </p>
+        </aside>
+      </div>
+    </section>
+
+    <!-- 2. EL QUIEBRE -->
+    <section id="quiebre" class="section">
+      <div class="container">
+        <div class="section__head">
+          <h2>Por qué una web normal no vende</h2>
+          <p>La mayoría de sitios en Perú son folletos estáticos sin trazabilidad ni cierre rápido.</p>
+        </div>
+        <div class="compare-grid">
+          <article class="card card--muted">
+            <span class="tag">Folleto web tradicional</span>
+            <h3>Bonito, pero frío</h3>
+            <ul>
+              <li>Formularios que nadie responde a tiempo.</li>
+              <li>Sin saber qué SKU o campaña generó ventas.</li>
+              <li>Dependencia de plugins rotos y soporte lento.</li>
+            </ul>
+          </article>
+          <article class="card card--accent">
+            <span class="tag tag--light">Plataforma de conversión</span>
+            <h3>Diseñada para cerrar</h3>
+            <ul>
+              <li>Mensaje de WhatsApp con contexto, SKU y monto.</li>
+              <li>Eventos <code>view_offer</code>, <code>click_whatsapp</code> y <code>checkout_intent</code>.</li>
+              <li>Cumplimiento local, respaldos fuera del servidor y SLA claro.</li>
+            </ul>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- 3. SIMULADOR INTERACTIVO -->
+    <section id="simulador" class="section section--alt">
+      <div class="container">
+        <div class="section__head">
+          <h2>Simulador de embudo por rubro</h2>
+          <p>Cambia el giro del negocio para ver cómo se adapta el mensaje de cierre y el registro de eventos.</p>
+        </div>
+
+        <div class="tabs" role="tablist" aria-label="Rubros de demostración">
+          <button class="tab is-active" data-niche="perfumeria" role="tab" aria-selected="true">
+            Perfumería / Retail (tipo LuckyScents)
+          </button>
+          <button class="tab" data-niche="clinica" role="tab" aria-selected="false">
+            Clínica / Servicios locales
+          </button>
+          <button class="tab" data-niche="b2b" role="tab" aria-selected="false">
+            Catálogo B2B / Mayorista
+          </button>
+        </div>
+
+        <div class="sim-grid">
+          <div class="card">
+            <label class="field">
+              <span>Producto / Servicio principal</span>
+              <input id="simItem" type="text" value="Decant 10ml + Envío Lima" />
+            </label>
+            <div class="two-cols">
+              <label class="field">
+                <span>Ticket promedio (S/)</span>
+                <input id="simTicket" type="number" min="20" step="5" value="145" />
+              </label>
+              <label class="field">
+                <span>Consultas / leads al mes</span>
+                <input id="simLeads" type="number" min="10" step="10" value="180" />
+              </label>
+            </div>
+            <div class="sim-result">
+              <div>
+                <span>Cierres estimados (demo)</span>
+                <strong id="simOrders">9 pedidos/mes</strong>
+              </div>
+              <div>
+                <span>Ingreso proyectado</span>
+                <strong id="simRevenue">S/ 1,305</strong>
+              </div>
+            </div>
+            <div class="actions">
+              <button id="simTriggerBtn" class="btn btn--primary" type="button">
+                Simular clic a WhatsApp + Evento
+              </button>
+              <a id="simWaLink" class="btn btn--ghost" href="#" target="_blank" rel="noopener">
+                Probar mensaje prellenado
+              </a>
+            </div>
+          </div>
+
+          <div class="card console-card">
+            <div class="console-card__head">
+              <span>Event Log / Payload</span>
+              <button id="clearLogBtn" class="link-btn" type="button">Limpiar</button>
+            </div>
+            <pre id="eventLog" class="console-log">[init] Plataforma de conversión lista (modo demo)</pre>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 4. ARQUITECTURA DE CONTINUIDAD -->
+    <section class="section">
+      <div class="container">
+        <div class="section__head">
+          <h2>Base técnica y continuidad</h2>
+          <p>Lo que queda blindado por detrás para que el negocio no pierda ventas ni control.</p>
+        </div>
+        <div class="features-grid">
+          <article class="card">
+            <h3>Titularidad de dominio</h3>
+            <p>Registro trazable a nombre/RUC del cliente (o con liberación pactada al día) y DNS ordenado.</p>
+          </article>
+          <article class="card">
+            <h3>Edge, SSL y caché</h3>
+            <p>Entrega rápida en móviles, HTTPS automático y rutas limpias sin exponer paneles innecesarios.</p>
+          </article>
+          <article class="card">
+            <h3>Respaldos y monitoreo</h3>
+            <p>Copias automatizadas fuera del servidor, vigilancia de caída y ventana de restauración probada.</p>
+          </article>
+          <article class="card">
+            <h3>Cumplimiento Perú</h3>
+            <p>Estructura lista para políticas claras, pasarelas locales y Libro de Reclamaciones (Ley 32495).</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- 5. PLANES Y ALCANCE -->
+    <section id="planes" class="section section--alt">
+      <div class="container">
+        <div class="section__head">
+          <h2>Escalones de implementación</h2>
+          <p>Referencia comercial inicial (50% adelanto para cubrir dominio/infraestructura + 50% al publicar).</p>
+        </div>
+        <div class="plans-grid">
+          <article class="card">
+            <span class="tag">Captación</span>
+            <h3>Landing de Conversión</h3>
+            <p class="price">S/ 750 – S/ 1,200</p>
+            <p class="subprice">+ S/ 45/mes continuidad</p>
+            <ul>
+              <li>1 vista enfocada en WhatsApp o agenda.</li>
+              <li>SEO local básico y eventos de clic.</li>
+              <li>Dominio + SSL + monitoreo.</li>
+            </ul>
+          </article>
+          <article class="card card--featured">
+            <span class="tag tag--light">Más pedido</span>
+            <h3>Catálogo / B2B</h3>
+            <p class="price">S/ 1,400 – S/ 2,300</p>
+            <p class="subprice">+ S/ 75/mes continuidad</p>
+            <ul>
+              <li>Catálogo filtrable con cotización directa.</li>
+              <li>GA4 / Pixel y respaldos automáticos.</li>
+              <li>1 ajuste menor mensual incluido.</li>
+            </ul>
+          </article>
+          <article class="card">
+            <span class="tag">E-commerce</span>
+            <h3>Tienda Lista para Cobrar</h3>
+            <p class="price">S/ 2,000 – S/ 3,200</p>
+            <p class="subprice">+ S/ 120–160/mes continuidad</p>
+            <ul>
+              <li>Carrito, stock, envíos y Yape/tarjeta.</li>
+              <li>Libro de Reclamaciones virtual.</li>
+              <li>Guía operativa de entrega.</li>
+            </ul>
+          </article>
+        </div>
+        <p class="scope-note">
+          <strong>No incluido en el plan mensual:</strong> rediseños completos, carga masiva de SKUs, gestión de pauta (Meta/Google Ads) ni soporte de equipos/correos ajenos al servidor web.
+        </p>
+      </div>
+    </section>
+
+    <!-- 6. FILTRO DE DIAGNÓSTICO -->
+    <section id="diagnostico" class="section">
+      <div class="container">
+        <div class="card diag-card">
+          <div>
+            <h2>Diagnóstico rápido por WhatsApp</h2>
+            <p>Completa 3 datos y genera el mensaje listo para revisar dónde se está cayendo tu embudo.</p>
+          </div>
+          <form id="diagForm" class="diag-form">
+            <input type="text" id="negocioInput" placeholder="Nombre del negocio (ej. Perfumería / Clínica)" required />
+            <select id="canalInput">
+              <option value="WhatsApp manual sin catálogo">Hoy cierro por WhatsApp manual</option>
+              <option value="Solo Instagram / TikTok">Solo vendo por redes sociales</option>
+              <option value="Web antigua que no convierte">Tengo web, pero no genera pedidos</option>
+            </select>
+            <input type="text" id="metaInput" placeholder="Meta (ej. +30 pedidos/mes o cotizaciones B2B)" required />
+            <button class="btn btn--primary" type="submit">Abrir WhatsApp con resumen</button>
+          </form>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="container footer__inner">
+      <span>ConvertLab PE — Demo técnica alojada en subdominio</span>
+      <span id="statusCounter">Eventos disparados: 0</span>
+    </div>
+  </footer>
+
+  <script src="app.js"></script>
+</body>
+</html>
